@@ -1,1 +1,1 @@
-Welcome to the kwin-quarter-tiling wiki!
+[Configuration](https://github.com/Jazqa/kwin-quarter-tiling/wiki/Configuration-Interface)
