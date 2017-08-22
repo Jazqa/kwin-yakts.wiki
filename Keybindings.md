@@ -2,7 +2,7 @@
 ![Keybindings](http://i.imgur.com/DRBw9ZH.png)
 
 ### Float On/Off 
-![Float](http://imgur.com/TTkr0pX.gif)
+![Float](http://imgur.com/46stQFj.gif)
 
 ### Move Up/Down/Left/Right 
 
