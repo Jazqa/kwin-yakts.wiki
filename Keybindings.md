@@ -14,3 +14,7 @@
 **Float**
 
 ![Float](http://imgur.com/N42E0NA.gif)
+
+### Float/Tile Desktop
+
+![Desk]http://imgur.com/XNRjA8Y.gif
