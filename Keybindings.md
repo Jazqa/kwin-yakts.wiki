@@ -1,3 +1,6 @@
+# Keybindings
+![Keybindings](http://i.imgur.com/DRBw9ZH.png)
+
 ### Float On/Off 
 ![Float](http://imgur.com/TTkr0pX.gif)
 
@@ -11,5 +14,3 @@
 **Float**
 
 ![Float](http://imgur.com/N42E0NA.gif)
-
-![Keybindings](http://i.imgur.com/DRBw9ZH.png)
